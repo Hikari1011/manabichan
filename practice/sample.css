@@ -1,0 +1,34 @@
+.test{
+    font-size:20px;
+    font-family:'Times New Roman', Times, serif;
+}
+header{
+    background-color: aquamarine;
+
+}
+main{
+    background-color: blanchedalmond;
+}
+footer{
+    background-color: blueviolet;
+}
+.span-test{
+    color:blue;
+
+}
+.font-test{
+    font-size:20px;
+    line-height:2;
+    font:100%/2 serif;
+    text-shadow:#ff0000 1px 1px;
+}
+th,td{
+    width:100px;
+    height:30px;
+}
+table{
+    border:1px solid #aaa;
+    padding:10px 20px 10px 20px;
+    margin:10px 20px 10px 20px;
+    float:right
+}
